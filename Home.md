@@ -4,4 +4,4 @@ About me - My Name is Rahul. Now I am a student. I am from Bihar and my passion 
 
 I am a content writer, a website manager, Search engine optimizer and web – developer.
 
-Recently I started New Website - [https://www.rahulit.com](Rahulit), [Andrimo](https://www.andrimo.com/).
+Recently I started New Website - [https://www.rahulit.com](Rahulit), [https://www.andrimo.com](Andrimo),.
